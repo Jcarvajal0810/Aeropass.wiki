@@ -1,11 +1,5 @@
 # Fault Injection Module
 
-> **Status in this repository**: fault injection (architecture annex C) is **out of scope** for this
-> backend — see [[Architecture]] → scope. The observability signals needed to verify each hypothesis
-> described below **are** implemented here (spec 002, see [[Observability]]). This page documents
-> the full module design so the team that implements it (or a future cycle of this same repo) has
-> the complete contract.
-
 This module deliberately and controllably triggers the failure conditions the system will encounter
 in operation, and verifies it behaves as the business case promises. This isn't an engineering
 hygiene practice: it's **the instrument that produces the evidence** for three Key Results that,
