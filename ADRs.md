@@ -1,25 +1,5 @@
 # Architecture Decision Records (ADR)
 
-> **Source note**: the delivery's formal ADR log (`AeroPass_ADRS_Entrega_2.xlsx`) is referenced in
-> the project's architecture document but wasn't attached along with the rest of the material used
-> to build this wiki. This page brings **(a)** the standard template to use, and **(b)** a first set
-> of ADRs reconstructed from decisions that are already documented and applied in the code and in
-> `constitution.md`. The team should import the full content of the delivery-2 spreadsheet here to
-> replace/complete this list.
-
-## Template
-
-```markdown
-## ADR-XXX: <decision title>
-
-- **Status**: Proposed | Accepted | Superseded by ADR-YYY | Deprecated
-- **Date**:
-- **Context**: what problem or obligation forces this decision?
-- **Decision**: what was decided, in one or two sentences.
-- **Alternatives considered**:
-- **Consequences**: what's gained, what's traded off, what remains pending.
-```
-
 ## ADR-001: Translate the AWS/Next.js reference architecture to a serverless stack on Vercel
 
 - **Status**: Accepted
